@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import ListGroup from './ListGroup';
+import ListGroup from './ListGroup.js';
 
 
 
