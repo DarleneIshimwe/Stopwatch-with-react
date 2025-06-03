@@ -1,15 +1,8 @@
-import React from 'react';
-import './App.css';
-import ListGroup from './ListGroup.js';
-
-
-
-function App() {
-  return (
-    <div className='App'>
-      <ListGroup />
-    </div>
-  );
+import React from "react"
+import StopWatch from "./StopWatch.js"
+function App(){
+    return(
+        <StopWatch/>
+    )
 }
-
-export default App;
+export default App
