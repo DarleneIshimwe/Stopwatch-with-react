@@ -1,5 +1,6 @@
-import React from "react"
-import StopWatch from "./StopWatch.js"
+
+import StopWatch from "./StopWatch.jsx"
+import "./App.css"
 function App(){
     return(
         <StopWatch/>

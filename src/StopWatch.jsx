@@ -43,12 +43,12 @@ function StopWatch() {
 
     return(
         <div>
-           <div>
+           <div className="container">
             {formatTime()}
             <div>
-                <button onClick={start}>start</button>
-                <button onClick={stop}>stop</button>
-                <button onClick={reset}>reset</button>
+                <button onClick={start}className="green">start</button>
+                <button onClick={stop}className="red">stop</button>
+                <button onClick={reset}className="blue">reset</button>
             </div>
            </div>
         </div>
